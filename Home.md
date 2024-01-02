@@ -14,3 +14,9 @@ public class HelloWorld {
 	}
 }
 ```
+
+> 다른 프로젝트에서 클래스의 메소드를 사용하는 방법
+```
+import Gugudan.*;
+Gugudan mygugudan=new Gugudan();
+```
