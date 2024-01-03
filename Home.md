@@ -21,5 +21,6 @@ import Gugudan.*;
 Gugudan mygugudan=new Gugudan();
 ```
 
->Ctrl+Space 자동완성\n
+>Ctrl+Space 자동완성
+
 >Ctrl+Shift+O 자동 import
